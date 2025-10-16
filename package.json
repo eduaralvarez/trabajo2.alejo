@@ -1,0 +1,31 @@
+{
+  "name": "ensayo-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build":"tsc",
+    "dev":"ts-node src/test.ts",
+    "main1":"ts-node src/tarea.ts",
+    "main2":"ts-node src/Transacion.ts",
+    "main3":"ts-node src/notificaciones.ts",
+    "main4":"ts-node src/formulario.ts",
+    "main5":"ts-node src/historial.ts",
+    "main6":"ts-node src/calificaciones.ts",
+    "main7":"ts-node src/control.ts",
+    "main8":"ts-node src/filtro.ts",
+    "main9":"ts-node src/conversor.ts",
+    "main10":"ts-node src/metodos.ts"
+
+
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.7.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
